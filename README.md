@@ -433,6 +433,21 @@ This is a community project and it needs more eyes and more test files. Contribu
 | 🌍 | **Docs & translations** |
 
 <details>
+<summary><b>Build the Windows executable</b></summary>
+
+<br>
+
+On Windows 10 or 11 with Python 3.8+ available on `PATH`, run this from the repository root:
+
+```bat
+build_exe.bat
+```
+
+The script installs PyInstaller and the optional extras, builds the application and leaves **`3MF-To-AD5X.exe`** in the repository root.
+
+</details>
+
+<details>
 <summary><b>What to include in an issue</b></summary>
 
 <br>
